@@ -1,6 +1,6 @@
 # NIP rent
 
-Aplikacja do rozliczania najmowanych mieszkań.
+Aplikacja do rozliczania najmowanych mieszkań w naszej dzielnicy.
 
 ## Getting started
 
